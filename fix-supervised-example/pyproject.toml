@@ -1,0 +1,17 @@
+[project]
+name = "fix-supervised-example"
+version = "0.1.0"
+description = "監督式學習（Supervised Learning）基礎講義與 scikit-learn 範例"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "scikit-learn>=1.5",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.40.2",
+    "jupyterlab-lsp>=5.3.0",
+]
