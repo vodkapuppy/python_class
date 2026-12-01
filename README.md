@@ -12,6 +12,7 @@
 - 📁 [2026_11_18/](./2026_11_18/)：2026-11-18 Python 函式呼叫、引數位置與特殊符號（*、**、/）教學講義與筆記本
 - 📁 [2026_11_25/](./2026_11_25/)：2026-11-25 Python `try-except` 例外處理教學講義（由淺至深：基礎捕捉、四重奏結構、`raise` 與實戰演練）
 - 📁 [2026_11_28_af/](./2026_11_28_af/)：2026-11-28（下午場）Python 例外處理（Exception Handling）完全指南：try-except-else-finally、raise 與自訂例外教學講義
+- 📁 [fix-supervised-example/](./fix-supervised-example/)：監督式學習（Supervised Learning）基礎講義與 scikit-learn 範例（Iris 分類、Pipeline、評估指標、交叉驗證）
 
 ---
 *維護者：vodkapuppy*
