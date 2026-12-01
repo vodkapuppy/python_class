@@ -1,0 +1,16 @@
+[project]
+name = "neural-network-2026-12-01"
+version = "0.1.0"
+description = "Python 神經網路（Neural Network）由淺至深教學講義與範例"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.40.2",
+    "jupyterlab-lsp>=5.3.0",
+]
