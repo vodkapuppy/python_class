@@ -7,10 +7,14 @@ requires-python = ">=3.12"
 dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "streamlit>=1.67.0",
 ]
 
 [dependency-groups]
 dev = [
     "basedpyright>=1.40.2",
     "jupyterlab-lsp>=5.3.0",
+    "pytest>=9.2.0",
 ]
